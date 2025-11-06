@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Here’s an expanded version of your `README.md` with more detailed sections, including more about how the app works, a troubleshooting guide, and a more comprehensive guide for developers who want to contribute:
 
 
@@ -165,3 +166,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **React.js** for creating an easy-to-use frontend framework.
 - **FontAwesome** for the icons used in the application.
 - **Google** for providing the seamless Google Sign-In API.
+=======
+# Job-Board
+A React.js-based job portal designed to connect job seekers with employers efficiently. The platform features an intuitive user interface for browsing and filtering job listings, applying for positions, and managing applications. Employers can post jobs, review candidates, and track applications.
+>>>>>>> bca9e2334d1058be94121676341a7f89bd2f27ae
